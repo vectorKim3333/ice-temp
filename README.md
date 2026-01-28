@@ -16,4 +16,6 @@
 한민님
 IMG_6876![IMG_6876](https://github.com/user-attachments/assets/58aaee42-b5d9-497c-8c64-73ec890c86b5)
 향아님
+<img width="165" height="144" alt="스크린샷 2026-01-28 오전 11 51 52" src="https://github.com/user-attachments/assets/fda3453e-3a6f-4e01-8b57-ccae84aa459e" />
+
 ![IMG_8932](https://github.com/user-attachments/assets/15f83938-469a-412a-87ad-52d09b4d0d26)
